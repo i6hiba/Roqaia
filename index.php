@@ -31,25 +31,25 @@ $softwareSkills = [
         'name' => 'Adobe Premiere Pro',
         'note' => 'Professional editing workflow and timeline control.',
         'icon' => 'Pr',
-        'image' => '',
+        'image' => 'assets/images/unnamed (2).png',
     ],
     [
         'name' => 'CapCut',
         'note' => 'Fast and polished short-form editing.',
         'icon' => 'Cc',
-        'image' => '',
+        'image' => 'assets/images/2a89c45ab3544c197daeafacdd3d9a6c.jpg',
     ],
     [
         'name' => 'Canva',
         'note' => 'Quick visual layouts, covers, and branded assets.',
         'icon' => 'Ca',
-        'image' => '',
+        'image' => 'assets/images/canva.png',
     ],
     [
         'name' => 'VN',
         'note' => 'Mobile-friendly editing and social-ready exports.',
         'icon' => 'VN',
-        'image' => '',
+        'image' => 'assets/images/VN.png',
     ],
 ];
 
@@ -134,20 +134,6 @@ $workSections = [
             ],
         ],
     ],
-];
-
-$services = [
-    ['title' => 'Video Editing', 'description' => 'Full edit construction from raw footage to final polished delivery with structure, pacing, and clean visual flow.'],
-    ['title' => 'Reels & Shorts', 'description' => 'High-retention short-form edits optimized for modern social media platforms and creator growth.'],
-    ['title' => 'Brand Storytelling', 'description' => 'Edits that strengthen campaigns, launches, and brand positioning through intentional sequencing and emotion.'],
-    ['title' => 'Visual Refinement', 'description' => 'Motion polish, timing cleanup, text styling, transitions, and detail work that upgrades the final result.'],
-];
-
-$process = [
-    ['step' => '01', 'title' => 'Inquiry', 'description' => 'You share the project type, target platform, tone, and timeline.'],
-    ['step' => '02', 'title' => 'Direction', 'description' => 'We align on editing style, structure, pace, and delivery expectations.'],
-    ['step' => '03', 'title' => 'Editing', 'description' => 'The edit is built with focus on flow, emotion, clarity, and premium finishing.'],
-    ['step' => '04', 'title' => 'Delivery', 'description' => 'You receive a clean and ready-to-publish final version.'],
 ];
 
 $storageDir = __DIR__ . DIRECTORY_SEPARATOR . 'storage';
@@ -333,12 +319,12 @@ function mediaExists(string $path): bool
         .brand-copy span { display: block; color: var(--muted); font-size: 12px; }
         .nav-links { display: flex; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: 14px; }
         .nav-links a:hover { color: var(--text); }
-        .nav-cta, .button-primary, .button-secondary { border-radius: 999px; font-weight: 800; transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease; }
+        .nav-cta, .button-primary, .button-secondary { border-radius: 999px; font-weight: 800; transition: transform 220ms cubic-bezier(.2,.8,.2,1), box-shadow 220ms cubic-bezier(.2,.8,.2,1), opacity 220ms ease, background 220ms ease; }
         .nav-cta, .button-primary { background: linear-gradient(135deg, var(--accent), var(--accent-dark)); color: #fffaf4; box-shadow: 0 12px 28px rgba(162, 59, 29, 0.24); }
         .nav-cta { padding: 12px 18px; }
         .button-primary, .button-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 22px; border: 0; cursor: pointer; font-size: 15px; }
         .button-secondary { background: rgba(255, 250, 244, 0.8); color: var(--text); border: 1px solid var(--line); }
-        .nav-cta:hover, .button-primary:hover, .button-secondary:hover { transform: translateY(-2px); }
+        .nav-cta:hover, .button-primary:hover, .button-secondary:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(162, 59, 29, 0.18); }
         .hero { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 24px; padding: 30px; border: 1px solid var(--line); border-radius: calc(var(--radius-xl) + 4px); background: linear-gradient(135deg, rgba(255, 248, 239, 0.9), rgba(248, 239, 227, 0.8)); box-shadow: var(--shadow); }
         .hero-copy { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
         .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--accent); font-weight: 800; margin-bottom: 16px; }
@@ -353,7 +339,8 @@ function mediaExists(string $path): bool
         .stat-card strong { display: block; margin-bottom: 6px; font-size: 24px; }
         .stat-card span { color: var(--muted); font-size: 13px; line-height: 1.6; }
         .hero-panel { display: grid; gap: 16px; }
-        .panel-card, .service-card, .contact-card, .process-card, .about-card, .accordion-card { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); box-shadow: 0 14px 36px rgba(72, 42, 19, 0.08); }
+        .panel-card, .contact-card, .about-card, .accordion-card, .software-card, .expertise-card { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); box-shadow: 0 14px 36px rgba(72, 42, 19, 0.08); transition: transform 260ms cubic-bezier(.2,.8,.2,1), box-shadow 260ms cubic-bezier(.2,.8,.2,1), border-color 260ms ease; }
+        .panel-card:hover, .contact-card:hover, .about-card:hover, .accordion-card:hover, .software-card:hover, .expertise-card:hover { transform: translateY(-4px); box-shadow: 0 22px 48px rgba(72, 42, 19, 0.12); border-color: rgba(162, 59, 29, 0.18); }
         .showcase-card { padding: 24px; min-height: 260px; background: linear-gradient(145deg, #8c311c, #22120d 78%); color: #fff8ef; }
         .showcase-card .mini-label { color: rgba(255, 248, 239, 0.7); display: block; margin-bottom: 16px; }
         .showcase-card h3 { font-family: "Cormorant Garamond", serif; font-size: 34px; margin-bottom: 10px; }
@@ -370,6 +357,7 @@ function mediaExists(string $path): bool
         .accordion-toggle {
             width: 100%; display: flex; justify-content: space-between; align-items: start; gap: 18px; padding: 22px 24px; border: 0; background: transparent; cursor: pointer; text-align: left;
         }
+        .accordion-toggle:hover .accordion-copy strong { color: var(--accent-dark); }
         .accordion-copy strong { display: block; font-size: 26px; font-family: "Cormorant Garamond", serif; margin-bottom: 6px; }
         .accordion-copy span, .accordion-copy p { color: var(--muted); line-height: 1.8; margin: 0; }
         .accordion-icon {
@@ -377,10 +365,12 @@ function mediaExists(string $path): bool
             transition: transform 220ms ease, background 220ms ease;
         }
         .accordion-card.is-open .accordion-icon { transform: rotate(45deg); background: rgba(162, 59, 29, 0.16); }
-        .accordion-panel { max-height: 0; overflow: hidden; transition: max-height 420ms cubic-bezier(.2,.8,.2,1); }
+        .accordion-panel { max-height: 0; overflow: hidden; opacity: 0; transition: max-height 520ms cubic-bezier(.2,.8,.2,1), opacity 260ms ease; }
+        .accordion-card.is-open .accordion-panel { opacity: 1; }
         .accordion-inner { padding: 0 24px 24px; }
         .media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
-        .media-card { overflow: hidden; border-radius: 18px; border: 1px solid var(--line); background: var(--surface-strong); box-shadow: inset 0 1px 0 rgba(255,255,255,0.65); }
+        .media-card { overflow: hidden; border-radius: 18px; border: 1px solid var(--line); background: var(--surface-strong); box-shadow: inset 0 1px 0 rgba(255,255,255,0.65); transition: transform 260ms cubic-bezier(.2,.8,.2,1), box-shadow 260ms cubic-bezier(.2,.8,.2,1); }
+        .media-card:hover { transform: translateY(-4px); box-shadow: 0 18px 34px rgba(72, 42, 19, 0.12), inset 0 1px 0 rgba(255,255,255,0.65); }
         .media-frame { position: relative; aspect-ratio: 16 / 10; background: linear-gradient(145deg, #382116, #c68a53); display: flex; align-items: center; justify-content: center; overflow: hidden; }
         .media-frame.is-portrait { aspect-ratio: 9 / 16; background: #120c09; }
         .media-frame img, .media-frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -391,17 +381,13 @@ function mediaExists(string $path): bool
         .media-meta .tag { display: inline-flex; margin-bottom: 12px; align-items: center; padding: 7px 11px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,0.64); color: var(--muted); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
         .media-meta h3 { font-size: 22px; font-family: "Cormorant Garamond", serif; margin-bottom: 8px; }
         .media-meta p { margin: 0; color: var(--muted); line-height: 1.8; font-size: 14px; }
-        .services-grid, .process-grid, .contact-grid, .about-grid { display: grid; gap: 18px; }
-        .services-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-        .service-card, .process-card, .contact-card, .about-card { padding: 22px; }
-        .service-card strong, .process-card strong, .contact-card strong, .about-card strong { display: block; margin-bottom: 10px; font-size: 20px; }
-        .service-card p, .process-card p, .contact-card p, .about-card p, .about-card li { color: var(--muted); line-height: 1.8; }
+        .contact-grid, .about-grid { display: grid; gap: 18px; }
+        .contact-card, .about-card { padding: 22px; }
+        .contact-card strong, .about-card strong { display: block; margin-bottom: 10px; font-size: 20px; }
+        .contact-card p, .about-card p, .about-card li { color: var(--muted); line-height: 1.8; }
         .skills-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 18px; }
         .software-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
         .software-card, .expertise-card { padding: 22px; }
-        .software-card {
-            border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); box-shadow: 0 14px 36px rgba(72, 42, 19, 0.08);
-        }
         .software-head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
         .software-icon {
             width: 52px; height: 52px; border-radius: 18px; display: grid; place-items: center; flex: 0 0 52px;
@@ -412,18 +398,12 @@ function mediaExists(string $path): bool
         .software-icon img { width: 100%; height: 100%; object-fit: cover; }
         .software-card strong, .expertise-card strong { display: block; margin-bottom: 6px; font-size: 20px; }
         .software-card p, .expertise-card p, .expertise-card li { color: var(--muted); line-height: 1.8; margin: 0; }
-        .expertise-card {
-            border: 1px solid var(--line); border-radius: var(--radius-lg); background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.28));
-            box-shadow: 0 14px 36px rgba(72, 42, 19, 0.08);
-        }
+        .expertise-card { background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.28)); }
         .expertise-card ul { margin: 14px 0 0; padding-left: 18px; }
         .about-grid { grid-template-columns: 0.9fr 1.1fr; }
         .about-highlight { background: linear-gradient(145deg, #7c2d12, #b45309 60%, #f2d4a3); color: #fff8ef; }
         .about-highlight p { color: rgba(255, 248, 239, 0.9); }
         .about-card ul { margin: 14px 0 0; padding-left: 18px; }
-        .process-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-        .process-card { position: relative; overflow: hidden; }
-        .process-card::after { content: attr(data-step); position: absolute; right: 16px; top: 10px; font-size: 50px; color: rgba(162, 59, 29, 0.08); font-weight: 800; }
         .contact-grid { grid-template-columns: 1fr 0.95fr; }
         .contact-list { display: grid; gap: 12px; }
         .contact-item { display: flex; justify-content: space-between; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
@@ -456,10 +436,10 @@ function mediaExists(string $path): bool
         .social-link svg {
             width: 16px; height: 16px; flex: 0 0 16px;
         }
-        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 520ms ease, transform 520ms ease; }
+        .reveal { opacity: 0; transform: translateY(32px) scale(0.985); transition: opacity 680ms cubic-bezier(.22,1,.36,1), transform 680ms cubic-bezier(.22,1,.36,1); transition-delay: var(--reveal-delay, 0ms); }
         .reveal.is-visible { opacity: 1; transform: translateY(0); }
         @media (max-width: 1040px) {
-            .hero, .services-grid, .about-grid, .process-grid, .contact-grid, .media-grid, .skills-layout, .software-grid { grid-template-columns: 1fr; }
+            .hero, .about-grid, .contact-grid, .media-grid, .skills-layout, .software-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 720px) {
             .page-shell { width: min(100% - 18px, 1180px); }
@@ -485,9 +465,8 @@ function mediaExists(string $path): bool
             </div>
             <nav class="nav-links">
                 <a href="#work">Work</a>
-                <a href="#services">Services</a>
+                <a href="#skills">Skills</a>
                 <a href="#about">About</a>
-                <a href="#process">Process</a>
                 <a href="#inquiry">Inquiry</a>
             </nav>
             <a class="nav-cta" href="#inquiry">Ask About a Project</a>
@@ -502,7 +481,6 @@ function mediaExists(string $path): bool
                     <div class="meta-row">
                         <span class="meta-pill"><?= htmlspecialchars($profile['role']) ?></span>
                         <span class="meta-pill"><?= htmlspecialchars($profile['location']) ?></span>
-                        <span class="meta-pill"><?= htmlspecialchars($profile['availability']) ?></span>
                     </div>
                 </div>
                 <div class="hero-actions">
@@ -522,7 +500,7 @@ function mediaExists(string $path): bool
                 <div class="showcase-card panel-card">
                     <span class="mini-label">Signature Direction</span>
                     <h3><?= htmlspecialchars($profile['headline']) ?></h3>
-                    <p>The portfolio is now built with expandable work sections so every category opens smoothly and reveals its own videos or images in a clean showcase layout.</p>
+                    <p>Clean edits, soft motion, and modern presentation shaped for brands, reels, and visual storytelling.</p>
                 </div>
                 <div class="floating-tiles">
                     <div class="tile"><strong>Specialties</strong><span><?= htmlspecialchars(implode(', ', $profile['specialties'])) ?></span></div>
@@ -535,9 +513,9 @@ function mediaExists(string $path): bool
             <div class="section-header">
                 <div>
                     <span class="eyebrow">Selected Work</span>
-                    <h2>Expandable Portfolio Sections</h2>
+                    <h2>Selected Work</h2>
                 </div>
-                <p>Each work category opens smoothly and can contain videos, cover thumbnails, still designs, and visual presentation pieces. This makes the portfolio feel much more interactive and premium.</p>
+                <p>Open each section to view reels, brand edits, and design work in a cleaner, more focused layout.</p>
             </div>
 
             <div class="accordion-stack">
@@ -587,31 +565,13 @@ function mediaExists(string $path): bool
             </div>
         </section>
 
-        <section class="section reveal" id="services">
-            <div class="section-header">
-                <div>
-                    <span class="eyebrow">Services</span>
-                    <h2>What This Portfolio Offers</h2>
-                </div>
-                <p>The service blocks are intentionally clear and direct so potential clients understand exactly how Roqaia can support their project.</p>
-            </div>
-            <div class="services-grid">
-                <?php foreach ($services as $service): ?>
-                    <article class="service-card">
-                        <strong><?= htmlspecialchars($service['title']) ?></strong>
-                        <p><?= htmlspecialchars($service['description']) ?></p>
-                    </article>
-                <?php endforeach; ?>
-            </div>
-        </section>
-
         <section class="section reveal" id="skills">
             <div class="section-header">
                 <div>
                     <span class="eyebrow">Skills & Expertise</span>
                     <h2>Tools And Creative Strengths</h2>
                 </div>
-                <p>This section presents software skills and professional strengths in a cleaner, more visual way. Each app card can also display a real application image later if you want.</p>
+                <p>The main tools and specialties behind the editing style.</p>
             </div>
             <div class="skills-layout">
                 <div class="software-grid">
@@ -649,9 +609,9 @@ function mediaExists(string $path): bool
             <div class="section-header">
                 <div>
                     <span class="eyebrow">About</span>
-                    <h2>Professional, Soft, And Built For Trust</h2>
+                    <h2>About Roqaia</h2>
                 </div>
-                <p>The colors, typography, and spacing are tuned to feel elegant and suitable for a creative video editor while keeping the portfolio modern and easy to explore.</p>
+                <p>A visual editor with a calm, polished style and a focus on work that feels clear, elegant, and memorable.</p>
             </div>
             <div class="about-grid">
                 <article class="about-card about-highlight">
@@ -669,37 +629,18 @@ function mediaExists(string $path): bool
             </div>
         </section>
 
-        <section class="section reveal" id="process">
-            <div class="section-header">
-                <div>
-                    <span class="eyebrow">Process</span>
-                    <h2>A Smooth Project Flow</h2>
-                </div>
-                <p>The project journey is kept simple, professional, and clear so the site feels trustworthy and easy to work with.</p>
-            </div>
-            <div class="process-grid">
-                <?php foreach ($process as $step): ?>
-                    <article class="process-card" data-step="<?= htmlspecialchars($step['step']) ?>">
-                        <strong><?= htmlspecialchars($step['title']) ?></strong>
-                        <p><?= htmlspecialchars($step['description']) ?></p>
-                    </article>
-                <?php endforeach; ?>
-            </div>
-        </section>
-
         <section class="section reveal" id="inquiry">
             <div class="section-header">
                 <div>
                     <span class="eyebrow">Inquiry</span>
-                    <h2>Let’s Discuss Your Project</h2>
+                    <h2>Let's Discuss Your Project</h2>
                 </div>
-                <p>This section is intentionally prominent to guide visitors toward the next step and make serious project inquiries feel simple.</p>
+                <p>For bookings, reels, brand edits, or custom visual work.</p>
             </div>
             <div class="contact-grid">
                 <article class="contact-card">
                     <strong>Project Inquiry</strong>
-                    <p>If you want a polished, premium edit for a reel, campaign, launch, or brand film, this is the section made for direct client contact.</p>
-                    <p>The full contact details are placed softly at the bottom of the page with direct icons for email, WhatsApp, and Instagram.</p>
+                    <p>Reach out for editing work, reels, campaigns, or design-focused visual content.</p>
                     <div class="contact-actions">
                         <a class="button-primary" href="mailto:<?= rawurlencode($profile['email']) ?>?subject=Project%20Inquiry">Email Inquiry</a>
                         <a class="button-secondary" href="<?= htmlspecialchars($whatsAppLink) ?>" target="_blank" rel="noopener">WhatsApp Inquiry</a>
@@ -721,7 +662,7 @@ function mediaExists(string $path): bool
         <footer class="footer">
             <div class="footer-meta">
                 <span><?= htmlspecialchars($profile['name']) ?> Portfolio</span>
-                <span>Total visits logged: <?= (int) $visitStats['total_visits'] ?> | Today: <?= (int) $visitStats['today_visits'] ?></span>
+                <span>Visits: <?= (int) $visitStats['total_visits'] ?> | Today: <?= (int) $visitStats['today_visits'] ?></span>
             </div>
             <div class="social-strip">
                 <a class="social-link" href="mailto:<?= htmlspecialchars($profile['email']) ?>" aria-label="Email <?= htmlspecialchars($profile['name']) ?>">
@@ -751,6 +692,9 @@ function mediaExists(string $path): bool
     <script>
         (function () {
             const revealItems = document.querySelectorAll('.reveal');
+            revealItems.forEach(function (item, index) {
+                item.style.setProperty('--reveal-delay', (index * 70) + 'ms');
+            });
             const revealObserver = new IntersectionObserver(function (entries) {
                 entries.forEach(function (entry) {
                     if (entry.isIntersecting) {
